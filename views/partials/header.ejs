@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - <%= title %></title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>AdminHub</span>
+        </div>
+        <nav>
+            <a href="/" class="<%= title === 'Dashboard' ? 'active' : '' %>">
+                <i class="fas fa-home"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="/profile" class="<%= title === 'User Profile' ? 'active' : '' %>">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+            <a href="#">
+                <i class="fas fa-cog"></i>
+                <span>Settings</span>
+            </a>
+        </nav>
+    </div>
+    <div class="main-content">
+        <header>
+            <div class="header-left">
+                <h1><%= title %></h1>
+            </div>
+            <div class="header-right">
+                <div class="user-info">
+                    <img src="https://ui-avatars.com/api/?name=Pragati+Ahir&background=6366f1&color=fff" alt="User Avatar">
+                    <span>Pragati Ahir</span>
+                </div>
+            </div>
+        </header>
+        <main>
